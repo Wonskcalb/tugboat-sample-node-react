@@ -5,3 +5,4 @@ components:
   - name: frontend
     path: frontend
     route: /
+database: true

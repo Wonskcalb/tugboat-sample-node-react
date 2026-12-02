@@ -5,6 +5,8 @@ const port = Number(process.env.PORT || 8080);
 
 const pool = new pg.Pool({
   connectionString: process.env.DATABASE_URL,
+  // Tugboat caps an app at 2 connections, and a rolling update runs two pods.
+  max: 1,
   connectionTimeoutMillis: 3000,
 });
 // Without a listener, an idle connection dropped by the database emits an error that crashes the process.
