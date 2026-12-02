@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "start": "vite preview --host 0.0.0.0 --port ${PORT:-8080}"
+    "start": "vite preview --configLoader native --host 0.0.0.0 --port ${PORT:-8080}"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^6.3.1",

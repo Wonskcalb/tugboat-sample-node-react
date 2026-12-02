@@ -1,0 +1,7 @@
+components:
+  - name: backend
+    path: backend
+    route: /api
+  - name: frontend
+    path: frontend
+    route: /
